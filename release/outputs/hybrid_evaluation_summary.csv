@@ -1,0 +1,2 @@
+evaluation_users,top_k,relevant_rating_threshold,cf_weight,content_weight,popularity_weight,precision_at_10,recall_at_10,hit_rate_at_10
+165,10,4.0,0.5,0.3,0.2,0.006060606060606061,0.06060606060606061,0.06060606060606061

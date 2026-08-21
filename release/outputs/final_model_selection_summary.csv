@@ -1,0 +1,2 @@
+selected_model,selection_basis,precision_winner,recall_winner,hit_rate_winner,test_set_used,recommendation_engines_rerun
+Item-Based Collaborative Filtering,"Highest mean of Precision@10, Recall@10, and Hit Rate@10",Item-Based Collaborative Filtering,Item-Based Collaborative Filtering,Item-Based Collaborative Filtering,False,False

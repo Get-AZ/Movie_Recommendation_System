@@ -1,0 +1,14 @@
+metric,value
+movie_count,87585.0
+rating_count,32000204.0
+user_count,200948.0
+rated_movie_count,84432.0
+global_rating_mean,3.540395736694336
+global_rating_std,1.0589860677719116
+rating_min,0.5
+rating_max,5.0
+missing_rating_rows,0.0
+invalid_rating_rows,0.0
+movie_rating_coverage_percent,96.40006850488098
+avg_ratings_per_user,159.24619304496684
+avg_ratings_per_movie,379.0056376729202

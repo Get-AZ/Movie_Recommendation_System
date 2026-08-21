@@ -1,0 +1,49 @@
+LEVEL 7 — MOVIE RECOMMENDATION SYSTEM
+FINAL OFFLINE MODEL PERFORMANCE REPORT
+======================================
+
+Final Selected Model:
+Item-Based Collaborative Filtering
+
+Evaluation Configuration:
+-------------------------
+Top-K: 10
+Relevant Rating Threshold: 4.0
+
+Final Model Performance:
+------------------------
+Precision@10 : 0.007487
+Recall@10    : 0.074866
+Hit Rate@10  : 0.074866
+Mean Metric  : 0.052406
+
+Model Comparison:
+-----------------
+Item-Based Collaborative Filtering
+  Precision@10: 0.007487
+  Recall@10:    0.074866
+  Hit Rate@10:  0.074866
+  Mean Metric:  0.052406
+
+Hybrid Recommender
+  Precision@10: 0.006061
+  Recall@10:    0.060606
+  Hit Rate@10:  0.060606
+  Mean Metric:  0.042424
+
+
+Evaluation Integrity:
+---------------------
+The validation set was used for offline evaluation.
+The test set was NOT loaded.
+The test set was NOT used for model selection.
+Recommendation engines were NOT rerun during final comparison.
+
+Conclusion:
+-----------
+Item-Based Collaborative Filtering achieved the strongest
+offline performance across Precision@10, Recall@10,
+Hit Rate@10, and the mean evaluation metric.
+
+The model is therefore selected as the final offline
+recommender for the project.

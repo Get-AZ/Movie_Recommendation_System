@@ -1,0 +1,2 @@
+model,top_k,relevant_rating_threshold,minimum_train_ratings,minimum_positive_ratings,evaluation_users,precision_at_10,recall_at_10,hit_rate_at_10
+Item-Based Collaborative Filtering,10,4.0,20,3,187,0.007486631016042781,0.0748663101604278,0.0748663101604278

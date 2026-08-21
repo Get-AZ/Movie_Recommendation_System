@@ -1,0 +1,12 @@
+relative_path,size_bytes,size_mb
+README.md,1430,0.0014
+data/item_based_cf_user_evaluation.csv,4861,0.0046
+data/hybrid_user_evaluation.csv,4292,0.0041
+outputs/item_based_cf_evaluation_summary.csv,256,0.0002
+outputs/hybrid_evaluation_summary.csv,220,0.0002
+outputs/popularity_baseline_recommender.csv,1614,0.0015
+outputs/final_model_comparison.csv,305,0.0003
+outputs/final_model_selection_summary.csv,332,0.0003
+outputs/final_model_performance_report.txt,1208,0.0012
+figures/final_model_performance_comparison.png,67156,0.064
+docs/RELEASE_MANIFEST.txt,934,0.0009

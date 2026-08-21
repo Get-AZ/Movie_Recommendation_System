@@ -1,0 +1,49 @@
+LEVEL 7 — MOVIE RECOMMENDATION SYSTEM
+FINAL RELEASE PACKAGE
+======================================
+
+FINAL MODEL
+-----------
+Item-Based Collaborative Filtering
+
+TOP-K
+-----
+10
+
+RELEVANT RATING THRESHOLD
+-------------------------
+4.0
+
+FINAL OFFLINE VALIDATION
+------------------------
+Precision@10 : 0.007487
+Recall@10    : 0.074866
+Hit Rate@10  : 0.074866
+Mean Metric  : 0.052406
+
+FINAL TEST-SET EVALUATION
+-------------------------
+The protected test set was intentionally used only
+for final model evaluation.
+
+The test set was NOT used for:
+
+- model training
+- CF matrix construction
+- similarity construction
+- candidate generation
+- ranking
+- hyperparameter tuning
+- model selection
+
+RELEASE STATUS
+--------------
+Final model selected.
+Offline validation completed.
+Final test evaluation completed.
+Release artifacts validated.
+
+IMPORTANT
+---------
+The protected test dataset is intentionally excluded
+from this release package.
