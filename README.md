@@ -1,3 +1,5 @@
+![Level 7 Movie Recommendation System](./Level%207.png?raw=true)
+
 # Movie Recommendation System — Level 7
 
 ## Overview
