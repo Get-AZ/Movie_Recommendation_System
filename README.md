@@ -2,6 +2,33 @@
 
 # Movie Recommendation System — Level 7
 
+## System Architecture
+
+```mermaid
+flowchart TD
+  N1["MovieLens 32M"]
+  N2["Temporal split"]
+  N3["Training ratings"]
+  N4["Item similarity"]
+  N5["Top 10 ranking"]
+  N6["Popularity and hybrid candidates"]
+  N7["Offline comparison"]
+  N8["Protected test"]
+  N9["Final evaluation"]
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+  N3 --> N6
+  N6 --> N7
+  N5 --> N7
+  N2 --> N8
+  N5 --> N9
+  N8 --> N9
+```
+
+The protected test is reserved for final evaluation. This repository publishes lightweight artifacts and evaluation evidence.
+
 ## Overview
 
 A multi-model movie recommendation system developed using the MovieLens
