@@ -4,20 +4,7 @@
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-  N1["`**Partition MovieLens ratings by time**
-The workflow sets aside protected test interactions before comparing ranking methods.`"]
-  N2["`**Build recommendation candidates from training**
-ratings The workflow compares popularity, item-based collaborative filtering, and a hybrid of collaborative, content, and popularity scores.`"]
-  N3["`**Select item-based collaborative filtering**
-The selected method uses movie similarities and a user's rating history to produce a top-ten list.`"]
-  N4["`**Evaluate recommendation quality**
-The protected interactions supply the final ranking metrics after selection.`"]
-  N1 --> N2
-  N2 --> N3
-  N3 --> N4
-```
+![Movie Recommendation System system architecture](docs/readme-system-architecture.svg)
 
 Item-based collaborative filtering builds movie-to-movie similarity from training ratings and ranks candidates using a user's rating history. The hybrid candidate combines collaborative, content, and popularity scores. The protected test stays outside similarity construction, ranking, tuning, and model selection. The public release provides lightweight artifacts and evaluation evidence.
 
