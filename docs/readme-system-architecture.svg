@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="415" viewBox="0 0 800 415" role="img" aria-labelledby="title description">
+<title id="title">Movie Recommendation System system architecture</title>
+<desc id="description">Partition MovieLens ratings by time. The workflow sets aside protected test interactions before comparing ranking methods. Build recommendation candidates from training. ratings The workflow compares popularity, item-based collaborative filtering, and a hybrid of collaborative, content, and popularity scores. Select item-based collaborative filtering. The selected method uses movie similarities and a user's rating history to produce a top-ten list. Evaluate recommendation quality. The protected interactions supply the final ranking metrics after selection.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L6 3 L0 6 Z" fill="#48617a"/></marker></defs>
+<rect width="800" height="415" fill="#fff"/>
+<path d="M362 88 V114" fill="none" stroke="#48617a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M362 193 V219" fill="none" stroke="#48617a" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M362 298 V324" fill="none" stroke="#48617a" stroke-width="2" marker-end="url(#arrow)"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172a3d">
+<rect x="16" y="12" width="692" height="76" rx="8" fill="#f0f6ff" stroke="#7894b0"/><text x="34" y="35" font-weight="700" font-size="17">Partition MovieLens ratings by time</text><text x="34" y="57" font-size="15">The workflow sets aside protected test interactions before comparing ranking</text><text x="34" y="76" font-size="15">methods.</text>
+<rect x="16" y="117" width="692" height="76" rx="8" fill="#f0f6ff" stroke="#7894b0"/><text x="34" y="140" font-weight="700" font-size="17">Build recommendation candidates from training</text><text x="34" y="162" font-size="15">ratings The workflow compares popularity, item-based collaborative filtering, and</text><text x="34" y="181" font-size="15">a hybrid of collaborative, content, and popularity scores.</text>
+<rect x="16" y="222" width="692" height="76" rx="8" fill="#f0f6ff" stroke="#7894b0"/><text x="34" y="245" font-weight="700" font-size="17">Select item-based collaborative filtering</text><text x="34" y="267" font-size="15">The selected method uses movie similarities and a user's rating history to produce</text><text x="34" y="286" font-size="15">a top-ten list.</text>
+<rect x="16" y="327" width="692" height="76" rx="8" fill="#f0f6ff" stroke="#7894b0"/><text x="34" y="350" font-weight="700" font-size="17">Evaluate recommendation quality</text><text x="34" y="372" font-size="15">The protected interactions supply the final ranking metrics after selection.</text>
+</g>
+</svg>
