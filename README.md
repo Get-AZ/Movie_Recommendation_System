@@ -6,28 +6,25 @@
 
 ```mermaid
 flowchart TD
-  N1["MovieLens 32M"]
-  N2["Temporal split"]
-  N3["Training ratings"]
-  N4["Item similarity"]
-  N5["Top 10 ranking"]
-  N6["Popularity and hybrid candidates"]
-  N7["Offline comparison"]
-  N8["Protected test"]
-  N9["Final evaluation"]
+  N1["MovieLens 32M ratings"]
+  N2["Split ratings by time"]
+  N3["Build candidates using training ratings"]
+  N4["Compare popularity, item-based CF, and hybrid rankings"]
+  N5["Select item-based collaborative filtering"]
+  N6["Generate top-ten recommendation lists"]
+  N7["Evaluate against protected test interactions"]
+  N8["Reserve protected test interactions"]
   N1 --> N2
   N2 --> N3
   N3 --> N4
   N4 --> N5
-  N3 --> N6
+  N5 --> N6
   N6 --> N7
-  N5 --> N7
   N2 --> N8
-  N5 --> N9
-  N8 --> N9
+  N8 --> N7
 ```
 
-The protected test is reserved for final evaluation. This repository publishes lightweight artifacts and evaluation evidence.
+Item-based collaborative filtering builds movie-to-movie similarity from training ratings and ranks candidates using a user's rating history. The hybrid candidate combines collaborative, content, and popularity scores. The protected test stays outside similarity construction, ranking, tuning, and model selection. The public release provides lightweight artifacts and evaluation evidence.
 
 ## Overview
 
